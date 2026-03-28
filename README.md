@@ -123,7 +123,7 @@ In congested cycles, clubs often travel with 20+ players "just in case." This wa
 
 --- 
 
-## ⚠️ Risks and Limitations: The Squad List Selector
+## ⚠️ Risks and Limitations:
 
 | Risk | Level | Mitigation |
 | :--- | :---: | :--- |
