@@ -135,6 +135,8 @@ In congested cycles, clubs often travel with 20+ players "just in case." This wa
 
 ---
 
+## 🔄 Version History
+
 ### v1.0 - Squad List ✅ Current
 
 **Date:** March 19 2026
